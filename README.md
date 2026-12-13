@@ -1,8 +1,5 @@
 # HLSL Language Support for CLion/Rider
-plugin providing syntax highlighting and DXC validation for HLSL (High Level Shading Language) files.
-
-![Example](example.png)
-
+plugin providing syntax highlighting HLSL (High Level Shading Language) files.
 ## Features
 
 - **Syntax highlighting** for keywords, types, built-in functions, semantics, preprocessor directives, numbers, strings, operators, and comments
@@ -11,8 +8,6 @@ plugin providing syntax highlighting and DXC validation for HLSL (High Level Sha
 - **Code completion** — keywords, types, built-in functions (with auto-inserted parentheses), semantics (suggested after `:`), local identifiers, and symbols pulled from included files (functions, struct-like names, `#define` macros, and top-level `const` globals)
 - **Code folding** — collapse any multi-line `{ ... }` block (functions, structs, cbuffers, control-flow blocks) and block comments, each region independent
 - **clang-format integration** — Reformat Code routes HLSL files through a user-configured `clang-format` binary that picks up your `.clang-format` file (walks up from the file's directory)
-- **DXC compiler validation** — real-time error and warning annotations powered by the DirectX Shader Compiler
-- **"Add DXC pragmas" intention** — inserts `#pragma hlsl profile` / `entry` / `hv` skeleton at the top of the file
 - **Line and block commenting** (`Ctrl+/`, `Ctrl+Shift+/`)
 - **Brace matching** for `()`, `{}`, `[]`
 - **Color settings page** — customize all highlight colors under Settings → Editor → Color Scheme → HLSL
@@ -22,25 +17,6 @@ plugin providing syntax highlighting and DXC validation for HLSL (High Level Sha
 `hlsl`, `hlsli`, `fx`, `fxh`
 
 Additional extensions can be added via Settings → Editor → File Types → HLSL.
-
-## DXC Validation
-
-The plugin can run the DirectX Shader Compiler (dxc) in the background to show compilation errors and warnings inline.
-
-### Setup
-
-1. Go to **Settings → Tools → HLSL / DXC**
-2. The plugin auto-detects `dxc.exe` from your PATH, Windows SDK, or Vulkan SDK
-3. Optionally set the path manually, default shader profile (default: `ps_6_6`), entry point (default: `main`), and HLSL version (default: `2021`)
-
-### Per-file Overrides
-
-Use pragma comments at the top of your shader files:
-
-```hlsl
-// #pragma hlsl profile vs_6_6
-// #pragma hlsl entry VSMain
-```
 
 ## clang-format
 

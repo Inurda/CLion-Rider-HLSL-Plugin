@@ -3,7 +3,7 @@
     <name>HLSL Language Support</name>
     <vendor>DOCC</vendor>
     <description><![CDATA[
-        Syntax highlighting and DXC validation for HLSL (High Level Shading Language) files.
+        Syntax highlighting HLSL (High Level Shading Language) files.
         Supports .hlsl and .hlsli file extensions by default.
         Additional extensions (.fx, .fxh, .vsh, .psh, .gsh, .csh, etc.) can be added via Settings > Editor > File Types > HLSL.
     ]]></description>
@@ -55,25 +55,6 @@
         <annotator
                 language="HLSL"
                 implementationClass="com.hlsl.highlighting.HlslStructNameAnnotator"/>
-
-        <externalAnnotator
-                language="HLSL"
-                implementationClass="com.hlsl.validation.HlslDxcAnnotator"/>
-
-        <applicationConfigurable
-                parentId="tools"
-                instance="com.hlsl.validation.HlslDxcConfigurable"
-                id="com.hlsl.validation.HlslDxcConfigurable"
-                displayName="HLSL / DXC"/>
-
-        <applicationService
-                serviceImplementation="com.hlsl.validation.HlslDxcSettings"/>
-
-        <intentionAction>
-            <language>HLSL</language>
-            <className>com.hlsl.intentions.HlslAddDxcPragmasIntention</className>
-            <category>HLSL</category>
-        </intentionAction>
 
         <formattingService
                 implementation="com.hlsl.formatting.HlslClangFormatService"/>
