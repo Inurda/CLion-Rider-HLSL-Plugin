@@ -44,10 +44,7 @@ public class HlslLexer extends LexerBase {
             "HullShader", "DomainShader", "ComputeShader",
             "export", "nointerpolation", "linear", "centroid", "noperspective",
             "sample", "precise", "globallycoherent",
-            "snorm", "unorm"
-    );
-
-    private static final Set<String> TYPE_KEYWORDS = Set.of(
+            "snorm", "unorm",
             // Scalar types
             "void", "bool", "int", "uint", "dword", "half", "float", "double",
             "min16float", "min10float", "min16int", "min12int", "min16uint",
@@ -78,7 +75,10 @@ public class HlslLexer extends LexerBase {
             "double2x2", "double2x3", "double2x4",
             "double3x2", "double3x3", "double3x4",
             "double4x2", "double4x3", "double4x4",
-            "vector", "matrix",
+            "vector", "matrix"
+    );
+
+    private static final Set<String> TYPE_KEYWORDS = Set.of(
             // Texture/sampler types
             "sampler", "sampler1D", "sampler2D", "sampler3D", "samplerCUBE",
             "SamplerState", "SamplerComparisonState",
