@@ -50,7 +50,7 @@ The plugin zip will be in `build/distributions/`.
 
 ## Compatibility
 
-- IntelliJ Platform 2024.1 – 2026.1
+- IntelliJ Platform 2024.1 – 2026.3
 - Works alongside the C/C++ plugin without conflicts
 
 ## License
